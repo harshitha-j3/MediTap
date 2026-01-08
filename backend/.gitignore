@@ -1,0 +1,14 @@
+# Node modules
+/node_modules
+
+# Environment files
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Optional: Mac or editor files
+.DS_Store
+*.swp
